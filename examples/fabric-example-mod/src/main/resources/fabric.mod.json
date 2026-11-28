@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "examplemod",
+  "version": "${version}",
+  "name": "Java Dev Skills Example Mod",
+  "description": "Minimal Fabric mod used to validate the Java Dev Skills package.",
+  "authors": ["Java Dev Skills contributors"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.examplemod.ExampleMod"],
+    "client": ["com.example.examplemod.ExampleModClient"]
+  },
+  "mixins": ["examplemod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

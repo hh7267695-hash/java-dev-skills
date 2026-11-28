@@ -1,0 +1,10 @@
+name: PaperExamplePlugin
+version: '${version}'
+main: com.example.paperplugin.ExamplePlugin
+description: Minimal Paper plugin used to validate the Java Dev Skills package.
+author: Java Dev Skills contributors
+api-version: '26.3'
+permissions:
+  example.hello:
+    description: Allows /hello
+    default: true
